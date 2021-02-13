@@ -1,7 +1,17 @@
+## Group
 CS6232-Project-G5
 
+## Participants
 Todd Smith - tsmith90@my.westga.edu
 
 Tomas Phan - tphan1@my.westga.edu
 
 Cody Lee - clee11@my.westga.edu
+
+## Purpose
+The purpose of this project is to apply knowledge learned in DB I and DB II to the design and implementation of a database-driven application.
+
+The application will mimic a database for a clinic to keep track of patient visits and diagnoses.
+
+
+
