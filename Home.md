@@ -14,4 +14,7 @@ The purpose of this project is to apply knowledge learned in DB I and DB II to t
 The application will mimic a database for a clinic to keep track of patient visits and diagnoses.
 
 
+## Iteration 0:
+Mockups:
+https://github.com/tsmith90/CS6232-Project-G5/blob/main/CS6232-Iteration0-FInalMockups.pdf
 
