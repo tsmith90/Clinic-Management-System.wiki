@@ -2,7 +2,7 @@
 CS6232-Project-G5
 
 ## Participants
-Todd Smith - tsmith90@my.westga.edu
+Todd Smith - tsmith90@my.westga.edu (Scrum Master)
 
 Tomas Phan - tphan1@my.westga.edu
 
